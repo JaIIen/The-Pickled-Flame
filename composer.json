@@ -1,0 +1,6 @@
+{
+    "require": {
+        "ext-json": "*",
+        "paypal/paypal-server-sdk": "^1.0"
+    }
+}
